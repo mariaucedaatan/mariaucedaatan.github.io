@@ -1,0 +1,10 @@
+title: "María Uceda Atán"
+description: "María Uceda Atán, Ph.D. researcher in Economics at the European University Institute"
+url: "https://mariaucedaatan.github.io"
+baseurl: ""
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
